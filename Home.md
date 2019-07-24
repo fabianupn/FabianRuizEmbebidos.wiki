@@ -5,8 +5,6 @@ Se encuentra el diseño del embebido en Kicad,como los gerber, esquemático, mod
 
 También se encuentran algunas recetas de como se desarrollaron y ajustaron algunas librarias y como se realizo las crooscompilacion.
 
-***Indice***
-
 
 [Preparación para crooscompliar el xc3sprog](https://github.com/fabianupn/FabianRuizEmbebidos/issues/1)
 
