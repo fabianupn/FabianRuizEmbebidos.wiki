@@ -8,7 +8,8 @@ También se encuentran algunas recetas de como se desarrollaron y ajustaron algu
 * [Realizar la compilación cruzada para la onion omega2+](https://github.com/fabianupn/FabianRuizEmbebidos/wiki/Cross-Compiling-for-the-Omega)
 * [Preparación para cros-compiling el xc3sprog](https://github.com/fabianupn/FabianRuizEmbebidos/issues/1)
 * [Proceso de instalación del openocd y cros-compiling](https://github.com/fabianupn/FabianRuizEmbebidos/wiki/cros-compiling_openocd)
-*[Linea de Cadena JTAG para lograr enlazar STM32 y FPGA](https://github.com/fabianupn/FabianRuizEmbebidos/wiki/Configurar-la-cadena-JTAG)
+
+* [Linea de Cadena JTAG para lograr enlazar STM32 y FPGA](https://github.com/fabianupn/FabianRuizEmbebidos/wiki/Configurar-la-cadena-JTAG)
 
 
 
