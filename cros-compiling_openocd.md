@@ -31,6 +31,7 @@ En el menu de configuración se debe navegar, primero hasta la sección "Utiliti
 ![](https://user-images.githubusercontent.com/50634168/61765554-2a273d80-ada3-11e9-8fbe-f8be3f19848b.png)
 
 > source$ make
+
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 Modificacion para la familia de los STM32F7x
 /////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
@@ -97,7 +98,8 @@ Para remover cualquier instalación solo basta con ejecutar el siguiente código
 > root@Omega-xxxx:~# opkg remove openocd
 
 ===============================================================================
-Continuamos con la instalación
+
+**Continuamos con la instalación**
 
 Luego vamos a la carpeta principal donde están los .ipk
 
