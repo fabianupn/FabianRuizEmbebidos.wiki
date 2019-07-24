@@ -3,7 +3,10 @@ En este repositorio se muestra el diseño de una sistema embebido en el cual con
 
 Se encuentra el diseño del embebido en Kicad,como los gerber, esquemático, modelo 3D. ademas todas los footprint y los datasheep que se utilizaron.  
 
-También se encuentran algunas recetas de como se desarrollaron y ajustaron algunas librarias y como se realizo las crooscompilacion. 
+También se encuentran algunas recetas de como se desarrollaron y ajustaron algunas librarias y como se realizo las crooscompilacion.
+
+***Indice***
+
 
 [Preparación para crooscompliar el xc3sprog](https://github.com/fabianupn/FabianRuizEmbebidos/issues/1)
 
