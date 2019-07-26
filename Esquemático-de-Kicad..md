@@ -49,8 +49,9 @@ la PCB si diseño a un bajo costo por una empresa China, la cual como minimo hiz
 
 > https://jlcpcb.com
 
+**Imagenes Producto final**
 
-/home/fabian/Descargas/WhatsApp Image 2019-07-25 at 9.52.35 PM.jpeg
+![image](https://user-images.githubusercontent.com/50634168/61922678-e8270480-af26-11e9-8e4e-2f1588acd6ad.png)
 
 
   
