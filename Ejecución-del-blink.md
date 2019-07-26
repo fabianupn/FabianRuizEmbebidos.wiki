@@ -1,5 +1,7 @@
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
 DISEÑO DEL BLINK
+
 /////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 **ARCHIVO PARA EL STM32F7X**
@@ -10,7 +12,7 @@ En el repositorio se encuentra el ChibiOS_Fabian donde se realizaron unos cambio
 
 Para la compilación entramos
 
-> cd ChibiOS_Fabian/demos/STM32/RT-STM32F722ZE-NUCLEO144$ 
+> cd ChibiOS_Fabian/demos/STM32/RT-STM32F722ZE-NUCLEO144
 
 Se cambia el programa main.c con los pines que se quieren
 y luego se hace el make.
@@ -23,6 +25,80 @@ En la carpeta build se compilan varias extenciones para programara el micro en e
 
 **ARCHIVO PARA LA FPGA**
 
-Para la FPGA tambien debemos compilar el archivo desde el computador. este se encuentra en la carpeta FPGA_blink_Fabian 
+Para la FPGA tambien debemos compilar el archivo desde el computador. este se encuentra en la carpeta FPGA_blink_Fabian, en la cuales se encuentran dos archivos de los cuales se encargan de la configuraciones del reloj y de la programación que realizara la FPGA. 
+> cd FPGA_blink_Fabian
+
+> FPGA_blink_Fabian$ make
+
+Este creara un archivo .bin el cual se utilizara para la el blink de la Sparatan. luego se envia a la fpga.
+
+> FPGA_blink_Fabian$ scp system.bit root@192.168.3.1:
+
+**ARCHIVO PARA EL BLINK DE LA ONION OMEGA2+ DIRECTA**
+
+todo los archivos `.sh` son aquello que se ejecutan en la consola, es decir los que se tenga ahí se ejecuta linea a linea. por esta razón se le dice que debe hacer con el pin que esta conectado directamente de la Onion al LED. 
+
+```
+#Onion Omega 2 Blinker
+#LED in GPIO18
+echo "18" >  "/sys/class/gpio/unexport"
+echo "18" >  "/sys/class/gpio/export"
+echo "out" > "/sys/class/gpio/gpio18/direction"
+while [ 1 ]
+do
+echo "1" >   "/sys/class/gpio/gpio18/value"
+sleep 1
+echo "0" >   "/sys/class/gpio/gpio18/value"
+sleep 1
+done
+```
+
+**EJECUCION DEL .sh QUE EJECUTA TODOS LOS BLINK Y LAS CADENAS JTAG**
+Este .sh permitirá manejar los gpio de la Onion para ejecutar los reset necesarios en los tiempos establecidos para programar el microprocesador y la FPGA. tambien ejecutando el openocd y el xc3sprog. 
+
+A continuación se muestra como es el código `script_programa.sh` . Recordar que todo se encuentra en el repositorio. este 
+```
+#!/bin/sh
+# BOOT0 GPIO19
+# NRST GPIO15
+# Boot0 = 1
+echo "19" >  "/sys/class/gpio/unexport"
+echo "19" >  "/sys/class/gpio/export"
+echo "out" > "/sys/class/gpio/gpio19/direction"
+echo "1" >   "/sys/class/gpio/gpio19/value"
+sleep 1
+# JTag Reset
+echo "15" >  "/sys/class/gpio/unexport"
+echo "15" >  "/sys/class/gpio/export"
+echo "out" > "/sys/class/gpio/gpio15/direction"
+echo "1" >   "/sys/class/gpio/gpio15/value"
+sleep 1
+echo "0" >  "/sys/class/gpio/gpio15/value"
+sleep 1
+# Programing FPGA
+xc3sprog -c sysfsgpio -v -p2 system.bit
+echo "1" >   "/sys/class/gpio/gpio15/value"
+# Programing FPGA
+#xc3sprog -c sysfsgpio -v -p0 system.bit
+# Programing STM32
+openocd -f onion.cfg
+# Boot0 = 0
+echo "0" >   "/sys/class/gpio/gpio19/value"
+sleep 1
+# JTag Reset
+echo "1" >   "/sys/class/gpio/gpio15/value"
+sleep 1
+echo "0" >  "/sys/class/gpio/gpio15/value"
+sleep 1
+echo "1" >   "/sys/class/gpio/gpio15/value"
+sh blink_onion.sh
+```
+
+
+
+
+
+
+
 
  
