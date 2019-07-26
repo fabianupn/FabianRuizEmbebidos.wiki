@@ -93,6 +93,13 @@ sleep 1
 echo "1" >   "/sys/class/gpio/gpio15/value"
 sh blink_onion.sh
 ```
+**Imagines del Blink**
+
+![image](https://user-images.githubusercontent.com/50634168/61926444-342d7580-af36-11e9-86b2-e47d8b7063f1.png)
+
+![image](https://user-images.githubusercontent.com/50634168/61926513-7b1b6b00-af36-11e9-832d-c727e35a8c38.png)
+
+![image](https://user-images.githubusercontent.com/50634168/61926567-a900af80-af36-11e9-848f-172b7198808f.png)
 
 
 
