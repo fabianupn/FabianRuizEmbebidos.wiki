@@ -1,6 +1,6 @@
 Bienvenidos a mi WIKI  **FabianRuizEmbebidos**
 
-En este repositorio se muestra el diseño de una sistema embebido en el cual contiene un onion Omega2+, un micro STM32F722Z  y una FPGA Spartan 6 y unos moduladores digitales MAX2030 (los cuales utilizan harck_RF).
+En este repositorio muestra el diseño de una sistema embebido el cual contiene un onion Omega2+, un micro STM32F722Z  y una FPGA Spartan 6 y unos moduladores digitales MAX2030 (los cuales utilizan harck_RF), para transmisiones de alta frecuencia. 
 
 Se encuentra el diseño del embebido en Kicad,como los gerber, esquemático, modelo 3D. ademas todas los footprint y los datasheep que se utilizaron.  
 
