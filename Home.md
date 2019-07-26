@@ -1,5 +1,6 @@
-Welcome to the FabianRuizEmbebidos wiki!
-En este repositorio se muestra el diseño de una sistema embebido en el cual contiene un onion Omega2+, un micro STM32F722Z  y una FPGA Spartan 6 y unos moduladores digitales MAX...(los cuales utilizan harck_RF).
+Bienvenidos a mi WIKI  **FabianRuizEmbebidos**
+
+En este repositorio se muestra el diseño de una sistema embebido en el cual contiene un onion Omega2+, un micro STM32F722Z  y una FPGA Spartan 6 y unos moduladores digitales MAX2030 (los cuales utilizan harck_RF).
 
 Se encuentra el diseño del embebido en Kicad,como los gerber, esquemático, modelo 3D. ademas todas los footprint y los datasheep que se utilizaron.  
 
@@ -15,7 +16,7 @@ También se encuentran algunas recetas de como se desarrollaron y ajustaron algu
 
 * [Linea de Cadena JTAG para lograr enlazar STM32 y FPGA](https://github.com/fabianupn/FabianRuizEmbebidos/wiki/Configurar-la-cadena-JTAG)
 
-*[Como hacer el Blink](https://github.com/fabianupn/FabianRuizEmbebidos/wiki/Ejecuci%C3%B3n-del-blink)
+* [Como hacer el Blink](https://github.com/fabianupn/FabianRuizEmbebidos/wiki/Ejecuci%C3%B3n-del-blink)
 
 
 **Este repositorio se puede descargar**
@@ -24,6 +25,8 @@ También se encuentran algunas recetas de como se desarrollaron y ajustaron algu
 
 Diseño y programación del embebido. 
 
-_Lic. Eder Fabian Ruiz_        correo: edruiza@unal.edu.co
+_Lic. Eder Fabian Ruiz_        
+
+Correo: edruiza@unal.edu.co
 
 
