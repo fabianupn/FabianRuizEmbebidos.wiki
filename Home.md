@@ -5,7 +5,7 @@ Se encuentra el diseño del embebido en Kicad,como los gerber, esquemático, mod
 
 También se encuentran algunas recetas de como se desarrollaron y ajustaron algunas librarias y como se realizo las crooscompilacion.
 
-*[Diseño en Kicad del Embebido](https://github.com/fabianupn/FabianRuizEmbebidos/wiki/Esquem%C3%A1tico-de-Kicad.)
+* [Diseño en Kicad del Embebido](https://github.com/fabianupn/FabianRuizEmbebidos/wiki/Esquem%C3%A1tico-de-Kicad.)
 
 * [Realizar la compilación cruzada para la onion omega2+](https://github.com/fabianupn/FabianRuizEmbebidos/wiki/Cross-Compiling-for-the-Omega)
 
@@ -18,5 +18,12 @@ También se encuentran algunas recetas de como se desarrollaron y ajustaron algu
 *[Como hacer el Blink](https://github.com/fabianupn/FabianRuizEmbebidos/wiki/Ejecuci%C3%B3n-del-blink)
 
 
+**Este repositorio se puede descargar**
+
+> https://github.com/fabianupn/FabianRuizEmbebidos.git
+
+Diseño y programación del embebido. 
+
+_Lic. Eder Fabian Ruiz_        correo: edruiza@unal.edu.co
 
 
