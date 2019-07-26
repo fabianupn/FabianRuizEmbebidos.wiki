@@ -75,7 +75,7 @@ sysfsgpio_jtag_nums 3 11 2 17
 sysfsgpio_trst_num 16
 
 ```
-Luego hay que buscar en xc3sprog el siguiente archivo `devlist.txt` en este hay que colocar el código ip que le genere el stm32f7x. Se ele adiciona la siguiente linea. 
+Luego hay que buscar en xc3sprog el siguiente archivo `devlist.txt` en este hay que colocar el código ip que le genere el stm32f7x. Se le adiciona la siguiente linea. _si no se llega a en contrar el archivo se puede buscar dentro de Source_.
 ```
 #STM 
 06410041     5   0x1 STM32L1_Med_density
