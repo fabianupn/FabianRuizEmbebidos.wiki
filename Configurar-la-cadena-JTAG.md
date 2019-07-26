@@ -75,10 +75,24 @@ sysfsgpio_jtag_nums 3 11 2 17
 sysfsgpio_trst_num 16
 
 ```
-Luego hay que buscar en xc3sprog el siguiente archivo 
-
-
-
+Luego hay que buscar en xc3sprog el siguiente archivo `devlist.txt` en este hay que colocar el código ip que le genere el stm32f7x. Se ele adiciona la siguiente linea. 
+```
+#STM 
+06410041     5   0x1 STM32L1_Med_density
+06411041     5   0x1 STM32F2
+06412041     5   0x1 STM32F1_Low_density
+06414041     5   0x1 STM32F1_High_density
+06416041     5   0x1 STM32L15
+06418041     5   0x1 STM32F1_Connectivity_line
+06420041     5   0x1 STM32F1_Low_Med_density_value
+06428041     5   0x1 STM32F1_High_density_value
+06430041     5   0x1 STM32F1_XL_density
+06422041     5   0x1 STM32F30x
+06432041     5   0x1 STM32F373
+06413041     5   0x1 STM32F4
+06452041     5   0x1 STM32F7  # esta es la parte que se le agregar ya que no tiene el STM32F7
+```
+y listo la cadena JTAG...
 
 
 
