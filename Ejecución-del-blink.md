@@ -3,12 +3,15 @@ DISEÑO DEL BLINK
 /////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 **ARCHIVO PARA EL STM32F7X**
+
 Para esto tan solo en chibiOS hacemos el .elf para luego enviarlo a la Onion Omega2+ y compilarlo allí para que la onion programe el micro. 
 
 En el repositorio se encuentra el ChibiOS_Fabian donde se realizaron unos cambios al reloj en cd /Board ya que se debe configurar el reloj con el cual se coloco uno diferente en Hardware y el cambio de un PLL o multiplicador de reloj para que se ejecute correctamente.
 
 Para la compilación entramos
+
 > cd ChibiOS_Fabian/demos/STM32/RT-STM32F722ZE-NUCLEO144$ 
+
 Se cambia el programa main.c con los pines que se quieren
 y luego se hace el make.
 
