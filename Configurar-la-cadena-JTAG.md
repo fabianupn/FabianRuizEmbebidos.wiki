@@ -75,7 +75,7 @@ sysfsgpio_jtag_nums 3 11 2 17
 sysfsgpio_trst_num 16
 
 ```
-
+Luego hay que buscar en xc3sprog el siguiente archivo 
 
 
 
