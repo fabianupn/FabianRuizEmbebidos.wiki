@@ -47,6 +47,10 @@ Los componetes se compraron en digikey (EEUU) y se importaron desde un casillero
 
 la PCB si diseño a un bajo costo por una empresa China, la cual como minimo hizo 5 PCB el link de la pagina se cita a continuación. 
 
+> https://jlcpcb.com
+
+
+/home/fabian/Descargas/WhatsApp Image 2019-07-25 at 9.52.35 PM.jpeg
 
 
   
